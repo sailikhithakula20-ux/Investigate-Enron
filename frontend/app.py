@@ -1,5 +1,14 @@
 """Streamlit landing page for Investigate Enron."""
 
+import sys
+from pathlib import Path
+
+# Add the project root to Python's import path
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 import streamlit as st
 
 from frontend.components.api_client import render_api_status_sidebar
