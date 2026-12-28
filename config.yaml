@@ -1,0 +1,59 @@
+# Investigate Enron - Central Configuration
+
+paths:
+  raw_maildir: "data/raw/maildir"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  cleaned_dir: "data/processed/cleaned"
+  models_dir: "models"
+  isolation_forest_dir: "models/isolation_forest"
+  nlp_models_dir: "models/nlp"
+  outputs_dir: "outputs"
+  figures_dir: "outputs/figures"
+  tables_dir: "outputs/tables"
+  network_graphs_dir: "outputs/network_graphs"
+  findings_dir: "outputs/findings"
+
+extraction:
+  batch_size: 5000
+  sample_limit: 2000
+  encoding_fallbacks:
+    - "utf-8"
+    - "latin-1"
+    - "cp1252"
+
+cleaning:
+  internal_domain: "enron.com"
+  min_year: 1997
+  max_year: 2003
+
+network:
+  internal_only: true
+  min_edge_weight: 2
+  top_n_nodes: 50
+
+nlp:
+  max_features: 5000
+  ngram_range: [1, 2]
+  min_df: 5
+  max_df: 0.85
+  n_topics: 8
+  top_words_per_topic: 10
+  sample_size: 25000
+
+anomaly_detection:
+  contamination: 0.05
+  n_estimators: 200
+  random_state: 42
+  after_hours_start: 19
+  after_hours_end: 7
+
+api:
+  host: "127.0.0.1"
+  port: 8000
+  base_url: "http://127.0.0.1:8000"
+
+dashboard:
+  title: "Investigate Enron"
+  subtitle: "Corporate Email Communications Analytics"
+  page_icon: "🔍"

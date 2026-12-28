@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw & generated datasets (never commit large Enron corpus or Parquet files)
+data/raw/
+data/interim/
+data/processed/
+
+# Large model artifacts
+models/*.joblib
+mels/**/*.joblib
+
+# Generated outputs
+outputs/figures/*.png
+outputs/figures/*.html
+outputs/tables/*.csv
+outputs/tables/*.parquet
+outputs/network_graphs/*.png
+outputs/network_graphs/*.html
+outputs/network_graphs/*.json
+outputs/findings/*.json
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.dbod
