@@ -1,0 +1,3426 @@
+{
+  "nodes": [
+    {
+      "id": "bob.ambrocik@enron.com",
+      "x": -0.0014500964979734998,
+      "y": -0.18537839791027647,
+      "total_weighted_degree": 15325,
+      "degree_centrality": 0.048698,
+      "betweenness_centrality": 0.0,
+      "community_id": 0
+    },
+    {
+      "id": "alan.comnes@enron.com",
+      "x": 0.16661924647515913,
+      "y": 0.0016966007660224752,
+      "total_weighted_degree": 15266,
+      "degree_centrality": 0.025431,
+      "betweenness_centrality": 0.000879,
+      "community_id": 4
+    },
+    {
+      "id": "shirley.crenshaw@enron.com",
+      "x": -0.08686936178193307,
+      "y": 0.15720064699712216,
+      "total_weighted_degree": 10993,
+      "degree_centrality": 0.02459,
+      "betweenness_centrality": 0.001764,
+      "community_id": 6
+    },
+    {
+      "id": "julie.clyatt@enron.com",
+      "x": 0.1001548436838122,
+      "y": -0.13264742428037232,
+      "total_weighted_degree": 13535,
+      "degree_centrality": 0.042205,
+      "betweenness_centrality": 0.000386,
+      "community_id": 0
+    },
+    {
+      "id": "tana.jones@enron.com",
+      "x": -0.11418611464189232,
+      "y": -0.031196123676634286,
+      "total_weighted_degree": 44545,
+      "degree_centrality": 0.066314,
+      "betweenness_centrality": 0.013336,
+      "community_id": 2
+    },
+    {
+      "id": "outlook.team@enron.com",
+      "x": -0.06070697774535598,
+      "y": 0.0068437092189071935,
+      "total_weighted_degree": 20657,
+      "degree_centrality": 0.073168,
+      "betweenness_centrality": 0.011154,
+      "community_id": 0
+    },
+    {
+      "id": "eric.bass@enron.com",
+      "x": 0.7888983483034222,
+      "y": -0.41878286068472004,
+      "total_weighted_degree": 11264,
+      "degree_centrality": 0.016594,
+      "betweenness_centrality": 0.001165,
+      "community_id": 0
+    },
+    {
+      "id": "leonardo.pacheco@enron.com",
+      "x": 0.05171348037754903,
+      "y": -0.06600684304549771,
+      "total_weighted_degree": 24562,
+      "degree_centrality": 0.011964,
+      "betweenness_centrality": 0.000229,
+      "community_id": 1
+    },
+    {
+      "id": "david.delainey@enron.com",
+      "x": 0.07179839106109744,
+      "y": -0.06139829695771015,
+      "total_weighted_degree": 10702,
+      "degree_centrality": 0.028738,
+      "betweenness_centrality": 0.001346,
+      "community_id": 1
+    },
+    {
+      "id": "chris.germany@enron.com",
+      "x": -0.6601525048423631,
+      "y": 0.13384375019980324,
+      "total_weighted_degree": 26342,
+      "degree_centrality": 0.031023,
+      "betweenness_centrality": 0.001803,
+      "community_id": 0
+    },
+    {
+      "id": "technology.enron@enron.com",
+      "x": 0.041277253140913496,
+      "y": -0.14290288685523145,
+      "total_weighted_degree": 15002,
+      "degree_centrality": 0.032526,
+      "betweenness_centrality": 0.0,
+      "community_id": 7
+    },
+    {
+      "id": "veronica.espinoza@enron.com",
+      "x": -0.06044527599655926,
+      "y": -0.0889759788407814,
+      "total_weighted_degree": 97892,
+      "degree_centrality": 0.02964,
+      "betweenness_centrality": 0.000925,
+      "community_id": 2
+    },
+    {
+      "id": "ginger.dernehl@enron.com",
+      "x": 0.10730370700375635,
+      "y": 0.01696686200137152,
+      "total_weighted_degree": 53426,
+      "degree_centrality": 0.030181,
+      "betweenness_centrality": 0.001475,
+      "community_id": 4
+    },
+    {
+      "id": "mary.cook@enron.com",
+      "x": -0.1956903704027389,
+      "y": -0.033489651220016035,
+      "total_weighted_degree": 12587,
+      "degree_centrality": 0.020141,
+      "betweenness_centrality": 0.000622,
+      "community_id": 2
+    },
+    {
+      "id": "mark.guzman@enron.com",
+      "x": 0.40711020455516334,
+      "y": -0.03729155172608794,
+      "total_weighted_degree": 10903,
+      "degree_centrality": 0.006734,
+      "betweenness_centrality": 1.1e-05,
+      "community_id": 11
+    },
+    {
+      "id": "mary.hain@enron.com",
+      "x": 0.09939394134501792,
+      "y": 0.005348065506413537,
+      "total_weighted_degree": 20122,
+      "degree_centrality": 0.0297,
+      "betweenness_centrality": 0.002673,
+      "community_id": 4
+    },
+    {
+      "id": "vince.kaminski@enron.com",
+      "x": -0.0543747470345136,
+      "y": 0.1045973922579729,
+      "total_weighted_degree": 18972,
+      "degree_centrality": 0.053508,
+      "betweenness_centrality": 0.020549,
+      "community_id": 6
+    },
+    {
+      "id": "rhonda.denton@enron.com",
+      "x": 0.22128373009978894,
+      "y": -0.006278293238778125,
+      "total_weighted_degree": 51912,
+      "degree_centrality": 0.01966,
+      "betweenness_centrality": 0.000686,
+      "community_id": 7
+    },
+    {
+      "id": "sara.shackleton@enron.com",
+      "x": -0.14968785900660267,
+      "y": -0.021221680392266257,
+      "total_weighted_degree": 25111,
+      "degree_centrality": 0.05435,
+      "betweenness_centrality": 0.00993,
+      "community_id": 2
+    },
+    {
+      "id": "louise.kitchen@enron.com",
+      "x": 0.005678317959351167,
+      "y": -0.06498632491242111,
+      "total_weighted_degree": 15007,
+      "degree_centrality": 0.053749,
+      "betweenness_centrality": 0.00674,
+      "community_id": 1
+    },
+    {
+      "id": "david.forster@enron.com",
+      "x": -0.005765226466472057,
+      "y": -0.07088112691466082,
+      "total_weighted_degree": 30448,
+      "degree_centrality": 0.086996,
+      "betweenness_centrality": 0.009899,
+      "community_id": 0
+    },
+    {
+      "id": "kay.chapman@enron.com",
+      "x": 0.019162982847953078,
+      "y": -0.02534726484092303,
+      "total_weighted_degree": 14354,
+      "degree_centrality": 0.03451,
+      "betweenness_centrality": 0.002017,
+      "community_id": 1
+    },
+    {
+      "id": "victor.lamadrid@enron.com",
+      "x": -0.7084888603104271,
+      "y": 0.14400789859813368,
+      "total_weighted_degree": 11450,
+      "degree_centrality": 0.017195,
+      "betweenness_centrality": 0.00067,
+      "community_id": 0
+    },
+    {
+      "id": "lorna.brennan@enron.com",
+      "x": -0.6648968835457247,
+      "y": 1.0,
+      "total_weighted_degree": 13432,
+      "degree_centrality": 0.011122,
+      "betweenness_centrality": 0.000227,
+      "community_id": 3
+    },
+    {
+      "id": "john.lavorato@enron.com",
+      "x": 0.08071334726543627,
+      "y": -0.10395790810945449,
+      "total_weighted_degree": 12522,
+      "degree_centrality": 0.048518,
+      "betweenness_centrality": 0.005519,
+      "community_id": 1
+    },
+    {
+      "id": "christi.nicolay@enron.com",
+      "x": 0.08789737110205902,
+      "y": 0.025462792712902922,
+      "total_weighted_degree": 13668,
+      "degree_centrality": 0.02477,
+      "betweenness_centrality": 0.001499,
+      "community_id": 4
+    },
+    {
+      "id": "jae.black@enron.com",
+      "x": -0.07264806652253576,
+      "y": -0.04919692578454841,
+      "total_weighted_degree": 44530,
+      "degree_centrality": 0.011784,
+      "betweenness_centrality": 0.000685,
+      "community_id": 7
+    },
+    {
+      "id": "kate.symes@enron.com",
+      "x": 0.26436995985494555,
+      "y": -0.03202733160439484,
+      "total_weighted_degree": 13382,
+      "degree_centrality": 0.015331,
+      "betweenness_centrality": 0.000591,
+      "community_id": 7
+    },
+    {
+      "id": "karen.denne@enron.com",
+      "x": 0.07113661060547019,
+      "y": 0.0191143955280206,
+      "total_weighted_degree": 11984,
+      "degree_centrality": 0.027836,
+      "betweenness_centrality": 0.001177,
+      "community_id": 4
+    },
+    {
+      "id": "janette.elbertson@enron.com",
+      "x": -0.1202522602244873,
+      "y": -0.0161521919876855,
+      "total_weighted_degree": 21961,
+      "degree_centrality": 0.033428,
+      "betweenness_centrality": 0.004587,
+      "community_id": 2
+    },
+    {
+      "id": "miyung.buster@enron.com",
+      "x": 0.055466453416761326,
+      "y": 0.06817453298381436,
+      "total_weighted_degree": 15636,
+      "degree_centrality": 0.006072,
+      "betweenness_centrality": 5.6e-05,
+      "community_id": 4
+    },
+    {
+      "id": "stephanie.panus@enron.com",
+      "x": -0.15763201088613052,
+      "y": -0.0403036829842461,
+      "total_weighted_degree": 19213,
+      "degree_centrality": 0.026393,
+      "betweenness_centrality": 0.000497,
+      "community_id": 2
+    },
+    {
+      "id": "cheryl.johnson@enron.com",
+      "x": -0.1570374172676995,
+      "y": 0.03420935751856443,
+      "total_weighted_degree": 67801,
+      "degree_centrality": 0.023928,
+      "betweenness_centrality": 0.00052,
+      "community_id": 2
+    },
+    {
+      "id": "susan.bailey@enron.com",
+      "x": -0.17825390571234945,
+      "y": 0.0009245461155177166,
+      "total_weighted_degree": 10739,
+      "degree_centrality": 0.026273,
+      "betweenness_centrality": 0.00082,
+      "community_id": 2
+    },
+    {
+      "id": "sally.beck@enron.com",
+      "x": 0.01936330097763098,
+      "y": -0.1444074498183605,
+      "total_weighted_degree": 11295,
+      "degree_centrality": 0.071725,
+      "betweenness_centrality": 0.017923,
+      "community_id": 1
+    },
+    {
+      "id": "rosalee.fleming@enron.com",
+      "x": 0.03619972011772331,
+      "y": -0.03525037764461797,
+      "total_weighted_degree": 14642,
+      "degree_centrality": 0.041243,
+      "betweenness_centrality": 0.005165,
+      "community_id": 1
+    },
+    {
+      "id": "maureen.mcvicker@enron.com",
+      "x": 0.08544093192296856,
+      "y": -0.024865548800926503,
+      "total_weighted_degree": 12504,
+      "degree_centrality": 0.033548,
+      "betweenness_centrality": 0.002277,
+      "community_id": 4
+    },
+    {
+      "id": "mark.taylor@enron.com",
+      "x": -0.10853768333161623,
+      "y": -0.04829096122175592,
+      "total_weighted_degree": 17796,
+      "degree_centrality": 0.055071,
+      "betweenness_centrality": 0.00804,
+      "community_id": 2
+    },
+    {
+      "id": "jeff.dasovich@enron.com",
+      "x": 0.10934401230969175,
+      "y": -0.001445544177021995,
+      "total_weighted_degree": 134746,
+      "degree_centrality": 0.056334,
+      "betweenness_centrality": 0.012669,
+      "community_id": 4
+    },
+    {
+      "id": "sarah.novosel@enron.com",
+      "x": 0.10971563633733952,
+      "y": 0.03361577172358434,
+      "total_weighted_degree": 11620,
+      "degree_centrality": 0.018818,
+      "betweenness_centrality": 0.000346,
+      "community_id": 4
+    },
+    {
+      "id": "richard.shapiro@enron.com",
+      "x": 0.06659967955575331,
+      "y": -4.0216451524523434e-05,
+      "total_weighted_degree": 20386,
+      "degree_centrality": 0.033067,
+      "betweenness_centrality": 0.001635,
+      "community_id": 4
+    },
+    {
+      "id": "taffy.milligan@enron.com",
+      "x": -0.1873438155394879,
+      "y": -0.02104156466333483,
+      "total_weighted_degree": 13313,
+      "degree_centrality": 0.020922,
+      "betweenness_centrality": 0.00262,
+      "community_id": 2
+    },
+    {
+      "id": "steven.kean@enron.com",
+      "x": 0.08288190199672023,
+      "y": -0.002454731262516635,
+      "total_weighted_degree": 25934,
+      "degree_centrality": 0.045332,
+      "betweenness_centrality": 0.011889,
+      "community_id": 4
+    },
+    {
+      "id": "tim.belden@enron.com",
+      "x": 0.17532005540429893,
+      "y": -0.05899453858656146,
+      "total_weighted_degree": 11060,
+      "degree_centrality": 0.025191,
+      "betweenness_centrality": 0.001251,
+      "community_id": 4
+    },
+    {
+      "id": "susan.mara@enron.com",
+      "x": 0.12453386598176149,
+      "y": -0.0005106372490844146,
+      "total_weighted_degree": 59440,
+      "degree_centrality": 0.028498,
+      "betweenness_centrality": 0.002309,
+      "community_id": 4
+    },
+    {
+      "id": "james.steffes@enron.com",
+      "x": 0.10758526792537361,
+      "y": -0.01908466742500224,
+      "total_weighted_degree": 22491,
+      "degree_centrality": 0.024229,
+      "betweenness_centrality": 0.000761,
+      "community_id": 4
+    },
+    {
+      "id": "janet.butler@enron.com",
+      "x": -0.08410221190904003,
+      "y": 0.24943387855835092,
+      "total_weighted_degree": 16406,
+      "degree_centrality": 0.012746,
+      "betweenness_centrality": 0.000957,
+      "community_id": 4
+    },
+    {
+      "id": "l..denton@enron.com",
+      "x": 0.26373078237150765,
+      "y": 0.008782128143595129,
+      "total_weighted_degree": 18114,
+      "degree_centrality": 0.018698,
+      "betweenness_centrality": 0.000534,
+      "community_id": 7
+    },
+    {
+      "id": "gerald.nemec@enron.com",
+      "x": -0.36942160565492704,
+      "y": -0.00531401207774044,
+      "total_weighted_degree": 11017,
+      "degree_centrality": 0.038778,
+      "betweenness_centrality": 0.016674,
+      "community_id": 2
+    },
+    {
+      "id": "pete.davis@enron.com",
+      "x": 0.3772499113224015,
+      "y": -0.020099333484943457,
+      "total_weighted_degree": 93987,
+      "degree_centrality": 0.002525,
+      "betweenness_centrality": 7.1e-05,
+      "community_id": 11
+    }
+  ],
+  "edges": [
+    {
+      "source": "bob.ambrocik@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 19
+    },
+    {
+      "source": "bob.ambrocik@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 19
+    },
+    {
+      "source": "bob.ambrocik@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 19
+    },
+    {
+      "source": "bob.ambrocik@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 19
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 338
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 316
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 117
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 127
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 433
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 215
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 52
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 47
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 98
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 10
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 10
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "mark.guzman@enron.com",
+      "weight": 77
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "kate.symes@enron.com",
+      "weight": 56
+    },
+    {
+      "source": "alan.comnes@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 106
+    },
+    {
+      "source": "shirley.crenshaw@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 770
+    },
+    {
+      "source": "shirley.crenshaw@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 36
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 36
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "jae.black@enron.com",
+      "weight": 36
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 25
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "l..denton@enron.com",
+      "weight": 25
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "victor.lamadrid@enron.com",
+      "weight": 25
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "leonardo.pacheco@enron.com",
+      "weight": 25
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 19
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "pete.davis@enron.com",
+      "weight": 9
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 9
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 9
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "julie.clyatt@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 513
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 309
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 376
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 844
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "cheryl.johnson@enron.com",
+      "weight": 57
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 1269
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 228
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 164
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 146
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "veronica.espinoza@enron.com",
+      "weight": 112
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "rhonda.denton@enron.com",
+      "weight": 25
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "tana.jones@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 32
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 32
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 32
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 32
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 32
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 32
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 28
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 11
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 36
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "mark.guzman@enron.com",
+      "weight": 36
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "shirley.crenshaw@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "cheryl.johnson@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "kate.symes@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "outlook.team@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 12
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 435
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 434
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 434
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 381
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 438
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 65
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 53
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 53
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 53
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "leonardo.pacheco@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 61
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 389
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 120
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 87
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 499
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 58
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 20
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 46
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 26
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "julie.clyatt@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "david.delainey@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "chris.germany@enron.com",
+      "target": "victor.lamadrid@enron.com",
+      "weight": 897
+    },
+    {
+      "source": "chris.germany@enron.com",
+      "target": "outlook.team@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "jae.black@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "julie.clyatt@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "technology.enron@enron.com",
+      "target": "victor.lamadrid@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 142
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 479
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 481
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 577
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 142
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 479
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 555
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 410
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 281
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 23
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 76
+    },
+    {
+      "source": "veronica.espinoza@enron.com",
+      "target": "rhonda.denton@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 625
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 545
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 445
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "miyung.buster@enron.com",
+      "weight": 86
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 362
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 502
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 429
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 517
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 456
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 297
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 507
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 73
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 40
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 38
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 33
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 30
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "ginger.dernehl@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "mary.cook@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 101
+    },
+    {
+      "source": "mary.cook@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 187
+    },
+    {
+      "source": "mary.cook@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 505
+    },
+    {
+      "source": "mary.cook@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 430
+    },
+    {
+      "source": "mary.cook@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 282
+    },
+    {
+      "source": "mary.cook@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 137
+    },
+    {
+      "source": "mary.cook@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 30
+    },
+    {
+      "source": "mary.cook@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "mark.guzman@enron.com",
+      "target": "kate.symes@enron.com",
+      "weight": 51
+    },
+    {
+      "source": "mark.guzman@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 12
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 468
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 405
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 238
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 108
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 370
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 11
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 11
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 620
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 341
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 234
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 149
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 416
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 102
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 108
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "rhonda.denton@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "janet.butler@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "mary.hain@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 84
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 30
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "shirley.crenshaw@enron.com",
+      "weight": 2131
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 54
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 18
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 78
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "vince.kaminski@enron.com",
+      "target": "outlook.team@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "rhonda.denton@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 280
+    },
+    {
+      "source": "rhonda.denton@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 280
+    },
+    {
+      "source": "rhonda.denton@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 195
+    },
+    {
+      "source": "rhonda.denton@enron.com",
+      "target": "mark.guzman@enron.com",
+      "weight": 283
+    },
+    {
+      "source": "rhonda.denton@enron.com",
+      "target": "kate.symes@enron.com",
+      "weight": 387
+    },
+    {
+      "source": "rhonda.denton@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "rhonda.denton@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 704
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 546
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 347
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 653
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 794
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 182
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "rhonda.denton@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "veronica.espinoza@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "sara.shackleton@enron.com",
+      "target": "l..denton@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 271
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 94
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 106
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 206
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 37
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "julie.clyatt@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "jae.black@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 161
+    },
+    {
+      "source": "louise.kitchen@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 291
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 105
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 25
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 58
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 93
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "leonardo.pacheco@enron.com",
+      "weight": 50
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "jae.black@enron.com",
+      "weight": 29
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "julie.clyatt@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 32
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 31
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "victor.lamadrid@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "l..denton@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "pete.davis@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 408
+    },
+    {
+      "source": "david.forster@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 56
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "shirley.crenshaw@enron.com",
+      "weight": 85
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 84
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 216
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 198
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 164
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 157
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 93
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 33
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 38
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "julie.clyatt@enron.com",
+      "weight": 18
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 29
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 34
+    },
+    {
+      "source": "kay.chapman@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 19
+    },
+    {
+      "source": "victor.lamadrid@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 388
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 18
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 142
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 216
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 12
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 12
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 166
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 9
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "jae.black@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "julie.clyatt@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "john.lavorato@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 315
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 403
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 90
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 323
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 86
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 22
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 421
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 9
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 17
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 199
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 93
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 51
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 11
+    },
+    {
+      "source": "christi.nicolay@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "jae.black@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 225
+    },
+    {
+      "source": "kate.symes@enron.com",
+      "target": "mark.guzman@enron.com",
+      "weight": 51
+    },
+    {
+      "source": "kate.symes@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 96
+    },
+    {
+      "source": "kate.symes@enron.com",
+      "target": "rhonda.denton@enron.com",
+      "weight": 199
+    },
+    {
+      "source": "kate.symes@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 11
+    },
+    {
+      "source": "kate.symes@enron.com",
+      "target": "cheryl.johnson@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "kate.symes@enron.com",
+      "target": "outlook.team@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "julie.clyatt@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 41
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 36
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 11
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 55
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 18
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 458
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 19
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 339
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 252
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 239
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 214
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 33
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 20
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 10
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "karen.denne@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 49
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 251
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 165
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 168
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 162
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 100
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 176
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 169
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 59
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 41
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 46
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 12
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 40
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 41
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 31
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 26
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 25
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "outlook.team@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "janette.elbertson@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 410
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 418
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 424
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 619
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 410
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 429
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "janet.butler@enron.com",
+      "weight": 271
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 57
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 155
+    },
+    {
+      "source": "miyung.buster@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 275
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 417
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 248
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "veronica.espinoza@enron.com",
+      "weight": 164
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 236
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "cheryl.johnson@enron.com",
+      "weight": 120
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 20
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 20
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 162
+    },
+    {
+      "source": "stephanie.panus@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 30
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 51
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 401
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "rhonda.denton@enron.com",
+      "weight": 318
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "victor.lamadrid@enron.com",
+      "weight": 366
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "veronica.espinoza@enron.com",
+      "weight": 365
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 335
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "l..denton@enron.com",
+      "weight": 51
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "kate.symes@enron.com",
+      "weight": 303
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 20
+    },
+    {
+      "source": "cheryl.johnson@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 77
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 179
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "l..denton@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 101
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "veronica.espinoza@enron.com",
+      "weight": 70
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 74
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "cheryl.johnson@enron.com",
+      "weight": 50
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "susan.bailey@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 62
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 33
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 20
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 47
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 78
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "rhonda.denton@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "victor.lamadrid@enron.com",
+      "weight": 18
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "eric.bass@enron.com",
+      "weight": 17
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "sally.beck@enron.com",
+      "target": "jae.black@enron.com",
+      "weight": 12
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 108
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 109
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 131
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 111
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 188
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 134
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 26
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "sally.beck@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 31
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 38
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "outlook.team@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "rosalee.fleming@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 30
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 83
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 41
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 274
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 48
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 183
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 174
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 83
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 143
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 49
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "miyung.buster@enron.com",
+      "weight": 24
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 23
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 88
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 35
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 39
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 22
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "kay.chapman@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "outlook.team@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "maureen.mcvicker@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 487
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 87
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 339
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 57
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 107
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "taffy.milligan@enron.com",
+      "weight": 166
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "leonardo.pacheco@enron.com",
+      "weight": 18
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 223
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 86
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 147
+    },
+    {
+      "source": "mark.taylor@enron.com",
+      "target": "outlook.team@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 2968
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 1493
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 3062
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 2845
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 2576
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "miyung.buster@enron.com",
+      "weight": 10
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 1597
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 466
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 1418
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 237
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 1128
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 156
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 33
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 53
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 163
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 127
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 137
+    },
+    {
+      "source": "jeff.dasovich@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 114
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 120
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 161
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 362
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 319
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 133
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 251
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 33
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 53
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 76
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 89
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "david.forster@enron.com",
+      "weight": 14
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 19
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 18
+    },
+    {
+      "source": "sarah.novosel@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 9
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 264
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 599
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 40
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 126
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 234
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 29
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 49
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 56
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 47
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 69
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 65
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 44
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 8
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "richard.shapiro@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 9
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 364
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 98
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 353
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "gerald.nemec@enron.com",
+      "weight": 85
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 388
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 301
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "stephanie.panus@enron.com",
+      "weight": 128
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "mary.cook@enron.com",
+      "weight": 196
+    },
+    {
+      "source": "taffy.milligan@enron.com",
+      "target": "veronica.espinoza@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 557
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 693
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 461
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 260
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 229
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "rosalee.fleming@enron.com",
+      "weight": 183
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 140
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 53
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 79
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 73
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 59
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 57
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 57
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 1098
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "miyung.buster@enron.com",
+      "weight": 29
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "leonardo.pacheco@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 11
+    },
+    {
+      "source": "steven.kean@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 20
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 26
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 23
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 28
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 7
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 22
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "mark.guzman@enron.com",
+      "weight": 38
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "kate.symes@enron.com",
+      "weight": 35
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 80
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 74
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 39
+    },
+    {
+      "source": "tim.belden@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 11
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 453
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 1296
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 229
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 567
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 829
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 496
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 806
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 412
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 28
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 681
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 638
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "mark.guzman@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 46
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 42
+    },
+    {
+      "source": "susan.mara@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "jeff.dasovich@enron.com",
+      "weight": 709
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 741
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 690
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "miyung.buster@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 446
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 277
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 295
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "karen.denne@enron.com",
+      "weight": 130
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 149
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 215
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 52
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "john.lavorato@enron.com",
+      "weight": 132
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "david.delainey@enron.com",
+      "weight": 159
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 74
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "ginger.dernehl@enron.com",
+      "weight": 23
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "maureen.mcvicker@enron.com",
+      "weight": 28
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "vince.kaminski@enron.com",
+      "weight": 5
+    },
+    {
+      "source": "james.steffes@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 4
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "lorna.brennan@enron.com",
+      "weight": 132
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "sarah.novosel@enron.com",
+      "weight": 194
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "richard.shapiro@enron.com",
+      "weight": 198
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "susan.mara@enron.com",
+      "weight": 185
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "alan.comnes@enron.com",
+      "weight": 90
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 138
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "steven.kean@enron.com",
+      "weight": 139
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "james.steffes@enron.com",
+      "weight": 172
+    },
+    {
+      "source": "janet.butler@enron.com",
+      "target": "mary.hain@enron.com",
+      "weight": 167
+    },
+    {
+      "source": "l..denton@enron.com",
+      "target": "susan.bailey@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "l..denton@enron.com",
+      "target": "tim.belden@enron.com",
+      "weight": 102
+    },
+    {
+      "source": "l..denton@enron.com",
+      "target": "kate.symes@enron.com",
+      "weight": 95
+    },
+    {
+      "source": "l..denton@enron.com",
+      "target": "mark.guzman@enron.com",
+      "weight": 27
+    },
+    {
+      "source": "l..denton@enron.com",
+      "target": "christi.nicolay@enron.com",
+      "weight": 16
+    },
+    {
+      "source": "l..denton@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 3
+    },
+    {
+      "source": "gerald.nemec@enron.com",
+      "target": "mark.taylor@enron.com",
+      "weight": 20
+    },
+    {
+      "source": "gerald.nemec@enron.com",
+      "target": "louise.kitchen@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "gerald.nemec@enron.com",
+      "target": "chris.germany@enron.com",
+      "weight": 6
+    },
+    {
+      "source": "gerald.nemec@enron.com",
+      "target": "tana.jones@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "gerald.nemec@enron.com",
+      "target": "janette.elbertson@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "gerald.nemec@enron.com",
+      "target": "sara.shackleton@enron.com",
+      "weight": 2
+    },
+    {
+      "source": "pete.davis@enron.com",
+      "target": "mark.guzman@enron.com",
+      "weight": 9071
+    },
+    {
+      "source": "pete.davis@enron.com",
+      "target": "kate.symes@enron.com",
+      "weight": 628
+    }
+  ]
+}

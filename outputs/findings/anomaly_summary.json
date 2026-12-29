@@ -1,0 +1,7 @@
+{
+  "total_records": 38933,
+  "flagged_anomalies": 1947,
+  "contamination": 0.05,
+  "unique_flagged_employees": 892,
+  "disclaimer": "Isolation Forest identifies statistically unusual communication volume or timing patterns for further investigation; it does not establish fraud or wrongdoing."
+}

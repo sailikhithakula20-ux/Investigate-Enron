@@ -1,0 +1,407 @@
+{
+  "processed_count": 24640,
+  "top_tfidf": [
+    {
+      "term": "time",
+      "score": 0.018414
+    },
+    {
+      "term": "meeting",
+      "score": 0.017711
+    },
+    {
+      "term": "know",
+      "score": 0.016513
+    },
+    {
+      "term": "eric",
+      "score": 0.014626
+    },
+    {
+      "term": "would",
+      "score": 0.014601
+    },
+    {
+      "term": "bass",
+      "score": 0.013957
+    },
+    {
+      "term": "let",
+      "score": 0.013584
+    },
+    {
+      "term": "new",
+      "score": 0.013457
+    },
+    {
+      "term": "fyi",
+      "score": 0.012514
+    },
+    {
+      "term": "lynn",
+      "score": 0.012451
+    },
+    {
+      "term": "description",
+      "score": 0.012432
+    },
+    {
+      "term": "get",
+      "score": 0.01214
+    },
+    {
+      "term": "rick",
+      "score": 0.011947
+    },
+    {
+      "term": "let know",
+      "score": 0.011693
+    },
+    {
+      "term": "need",
+      "score": 0.011651
+    },
+    {
+      "term": "call",
+      "score": 0.011488
+    },
+    {
+      "term": "team",
+      "score": 0.01089
+    },
+    {
+      "term": "week",
+      "score": 0.010707
+    },
+    {
+      "term": "gas",
+      "score": 0.010168
+    },
+    {
+      "term": "like",
+      "score": 0.010153
+    },
+    {
+      "term": "phillip",
+      "score": 0.009922
+    },
+    {
+      "term": "information",
+      "score": 0.009771
+    },
+    {
+      "term": "eric bass",
+      "score": 0.009575
+    },
+    {
+      "term": "game",
+      "score": 0.009496
+    },
+    {
+      "term": "report",
+      "score": 0.009303
+    },
+    {
+      "term": "date",
+      "score": 0.009235
+    },
+    {
+      "term": "one",
+      "score": 0.009234
+    },
+    {
+      "term": "want",
+      "score": 0.009045
+    },
+    {
+      "term": "see",
+      "score": 0.008951
+    },
+    {
+      "term": "good",
+      "score": 0.008928
+    },
+    {
+      "term": "going",
+      "score": 0.008857
+    },
+    {
+      "term": "office",
+      "score": 0.008786
+    },
+    {
+      "term": "day",
+      "score": 0.008764
+    },
+    {
+      "term": "sally",
+      "score": 0.008716
+    },
+    {
+      "term": "email",
+      "score": 0.008649
+    },
+    {
+      "term": "attached",
+      "score": 0.008378
+    },
+    {
+      "term": "today",
+      "score": 0.008048
+    },
+    {
+      "term": "questions",
+      "score": 0.008048
+    },
+    {
+      "term": "request",
+      "score": 0.00803
+    },
+    {
+      "term": "mail",
+      "score": 0.007976
+    },
+    {
+      "term": "work",
+      "score": 0.007862
+    },
+    {
+      "term": "corp",
+      "score": 0.00783
+    },
+    {
+      "term": "michelle",
+      "score": 0.007823
+    },
+    {
+      "term": "think",
+      "score": 0.007676
+    },
+    {
+      "term": "make",
+      "score": 0.007619
+    },
+    {
+      "term": "may",
+      "score": 0.007552
+    },
+    {
+      "term": "calendar",
+      "score": 0.007311
+    },
+    {
+      "term": "list",
+      "score": 0.007193
+    },
+    {
+      "term": "don",
+      "score": 0.007145
+    },
+    {
+      "term": "friday",
+      "score": 0.007041
+    }
+  ],
+  "top_bow": [
+    {
+      "term": "font",
+      "count": 22086
+    },
+    {
+      "term": "time",
+      "count": 10142
+    },
+    {
+      "term": "week",
+      "count": 10100
+    },
+    {
+      "term": "new",
+      "count": 7951
+    },
+    {
+      "term": "game",
+      "count": 7940
+    },
+    {
+      "term": "size",
+      "count": 7803
+    },
+    {
+      "term": "align",
+      "count": 7763
+    },
+    {
+      "term": "would",
+      "count": 7659
+    },
+    {
+      "term": "one",
+      "count": 7521
+    },
+    {
+      "term": "class",
+      "count": 7204
+    },
+    {
+      "term": "font size",
+      "count": 6822
+    },
+    {
+      "term": "right",
+      "count": 6535
+    },
+    {
+      "term": "know",
+      "count": 6330
+    },
+    {
+      "term": "image",
+      "count": 6049
+    },
+    {
+      "term": "get",
+      "count": 6026
+    },
+    {
+      "term": "updated",
+      "count": 5967
+    },
+    {
+      "term": "team",
+      "count": 5896
+    },
+    {
+      "term": "may",
+      "count": 5571
+    },
+    {
+      "term": "last",
+      "count": 5374
+    },
+    {
+      "term": "font font",
+      "count": 5292
+    },
+    {
+      "term": "free",
+      "count": 5277
+    },
+    {
+      "term": "see",
+      "count": 5205
+    },
+    {
+      "term": "like",
+      "count": 5177
+    },
+    {
+      "term": "information",
+      "count": 5122
+    },
+    {
+      "term": "way",
+      "count": 4911
+    },
+    {
+      "term": "day",
+      "count": 4860
+    },
+    {
+      "term": "href",
+      "count": 4835
+    },
+    {
+      "term": "year",
+      "count": 4749
+    },
+    {
+      "term": "eric",
+      "count": 4674
+    },
+    {
+      "term": "need",
+      "count": 4627
+    },
+    {
+      "term": "meeting",
+      "count": 4584
+    },
+    {
+      "term": "let",
+      "count": 4449
+    },
+    {
+      "term": "align right",
+      "count": 4394
+    },
+    {
+      "term": "date",
+      "count": 4356
+    },
+    {
+      "term": "bass",
+      "count": 4134
+    },
+    {
+      "term": "corp",
+      "count": 4094
+    },
+    {
+      "term": "gas",
+      "count": 4045
+    },
+    {
+      "term": "back",
+      "count": 4025
+    },
+    {
+      "term": "fantasy",
+      "count": 4004
+    },
+    {
+      "term": "class align",
+      "count": 3985
+    },
+    {
+      "term": "call",
+      "count": 3933
+    },
+    {
+      "term": "also",
+      "count": 3921
+    },
+    {
+      "term": "face",
+      "count": 3855
+    },
+    {
+      "term": "could",
+      "count": 3774
+    },
+    {
+      "term": "business",
+      "count": 3773
+    },
+    {
+      "term": "email",
+      "count": 3728
+    },
+    {
+      "term": "make",
+      "count": 3699
+    },
+    {
+      "term": "good",
+      "count": 3620
+    },
+    {
+      "term": "sunday",
+      "count": 3537
+    },
+    {
+      "term": "arial",
+      "count": 3480
+    }
+  ]
+}

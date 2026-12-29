@@ -1,0 +1,8 @@
+{
+  "nodes": 16634,
+  "edges": 150631,
+  "density": 0.000544,
+  "communities": 33,
+  "top_subgraph_nodes": 50,
+  "top_subgraph_edges": 594
+}

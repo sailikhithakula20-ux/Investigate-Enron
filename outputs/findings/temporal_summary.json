@@ -1,0 +1,15 @@
+{
+  "years_covered": [
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002
+  ],
+  "total_in_range": 398159,
+  "peak_month": {
+    "year_month": "2001-04",
+    "email_count": 27923
+  }
+}

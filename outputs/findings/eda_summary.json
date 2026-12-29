@@ -1,0 +1,33 @@
+{
+  "total_emails": 398580,
+  "unique_senders": 16500,
+  "unique_recipients": 62412,
+  "duplicate_message_ids": 0,
+  "date_range": {
+    "start": "1980-01-01T00:00:00+00:00",
+    "end": "2007-02-11T21:32:50+00:00"
+  },
+  "missing_values": {
+    "date_utc": 0,
+    "from_email": 680,
+    "subject": 14581
+  },
+  "body_length_stats": {
+    "count": 398580,
+    "mean": 1792.16,
+    "median": 724.0,
+    "std": 8058.72,
+    "min": 1.0,
+    "max": 1697132.0,
+    "p95": 5775.05
+  },
+  "recipient_count_stats": {
+    "count": 398580,
+    "mean": 7.34,
+    "median": 1.0,
+    "std": 24.03,
+    "min": 0.0,
+    "max": 890.0,
+    "p95": 29.0
+  }
+}

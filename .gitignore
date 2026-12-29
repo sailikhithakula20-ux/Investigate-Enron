@@ -22,15 +22,12 @@ data/processed/
 models/*.joblib
 mels/**/*.joblib
 
-# Generated outputs
+# Generated outputs (keep lightweight findings, tables & subgraph JSON tracked for deployment)
 outputs/figures/*.png
 outputs/figures/*.html
-outputs/tables/*.csv
 outputs/tables/*.parquet
 outputs/network_graphs/*.png
 outputs/network_graphs/*.html
-outputs/network_graphs/*.json
-outputs/findings/*.json
 
 # Environment & OS files
 .env

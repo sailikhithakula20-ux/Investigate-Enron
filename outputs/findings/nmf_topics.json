@@ -1,0 +1,504 @@
+{
+  "n_topics": 8,
+  "documents_modeled": 24640,
+  "topics": [
+    {
+      "topic_id": 0,
+      "label": "Topic 0",
+      "top_terms": [
+        "description",
+        "time",
+        "calendar entry",
+        "detailed description",
+        "entry",
+        "chairperson",
+        "team detailed",
+        "chairperson outlook",
+        "time central",
+        "appointment"
+      ],
+      "term_weights": [
+        {
+          "term": "description",
+          "weight": 1.8378
+        },
+        {
+          "term": "time",
+          "weight": 1.1901
+        },
+        {
+          "term": "calendar entry",
+          "weight": 0.9486
+        },
+        {
+          "term": "detailed description",
+          "weight": 0.9484
+        },
+        {
+          "term": "entry",
+          "weight": 0.9295
+        },
+        {
+          "term": "chairperson",
+          "weight": 0.9188
+        },
+        {
+          "term": "team detailed",
+          "weight": 0.9117
+        },
+        {
+          "term": "chairperson outlook",
+          "weight": 0.9117
+        },
+        {
+          "term": "time central",
+          "weight": 0.9097
+        },
+        {
+          "term": "appointment",
+          "weight": 0.9089
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "label": "Topic 1",
+      "top_terms": [
+        "new",
+        "would",
+        "information",
+        "gas",
+        "call",
+        "report",
+        "business",
+        "email",
+        "risk",
+        "may"
+      ],
+      "term_weights": [
+        {
+          "term": "new",
+          "weight": 0.8373
+        },
+        {
+          "term": "would",
+          "weight": 0.7073
+        },
+        {
+          "term": "information",
+          "weight": 0.6849
+        },
+        {
+          "term": "gas",
+          "weight": 0.654
+        },
+        {
+          "term": "call",
+          "weight": 0.6171
+        },
+        {
+          "term": "report",
+          "weight": 0.5639
+        },
+        {
+          "term": "business",
+          "weight": 0.5486
+        },
+        {
+          "term": "email",
+          "weight": 0.5076
+        },
+        {
+          "term": "risk",
+          "weight": 0.5058
+        },
+        {
+          "term": "may",
+          "weight": 0.4925
+        }
+      ]
+    },
+    {
+      "topic_id": 2,
+      "label": "Topic 2",
+      "top_terms": [
+        "bass",
+        "eric",
+        "eric bass",
+        "ees",
+        "shanna",
+        "corp",
+        "bryan",
+        "hull",
+        "bryan hull",
+        "america corp"
+      ],
+      "term_weights": [
+        {
+          "term": "bass",
+          "weight": 1.8067
+        },
+        {
+          "term": "eric",
+          "weight": 1.5361
+        },
+        {
+          "term": "eric bass",
+          "weight": 1.3404
+        },
+        {
+          "term": "ees",
+          "weight": 0.8307
+        },
+        {
+          "term": "shanna",
+          "weight": 0.5069
+        },
+        {
+          "term": "corp",
+          "weight": 0.5027
+        },
+        {
+          "term": "bryan",
+          "weight": 0.4657
+        },
+        {
+          "term": "hull",
+          "weight": 0.4571
+        },
+        {
+          "term": "bryan hull",
+          "weight": 0.4534
+        },
+        {
+          "term": "america corp",
+          "weight": 0.4167
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "label": "Topic 3",
+      "top_terms": [
+        "fyi",
+        "lynn",
+        "fyi lynn",
+        "rick",
+        "oneok",
+        "ava",
+        "update",
+        "letter",
+        "positions",
+        "michelle"
+      ],
+      "term_weights": [
+        {
+          "term": "fyi",
+          "weight": 3.285
+        },
+        {
+          "term": "lynn",
+          "weight": 1.1249
+        },
+        {
+          "term": "fyi lynn",
+          "weight": 0.8638
+        },
+        {
+          "term": "rick",
+          "weight": 0.7905
+        },
+        {
+          "term": "oneok",
+          "weight": 0.168
+        },
+        {
+          "term": "ava",
+          "weight": 0.1211
+        },
+        {
+          "term": "update",
+          "weight": 0.1007
+        },
+        {
+          "term": "letter",
+          "weight": 0.0998
+        },
+        {
+          "term": "positions",
+          "weight": 0.0953
+        },
+        {
+          "term": "michelle",
+          "weight": 0.0919
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "label": "Topic 4",
+      "top_terms": [
+        "request",
+        "request request",
+        "resource",
+        "approval",
+        "access request",
+        "access",
+        "request create",
+        "resource name",
+        "resource type",
+        "create date"
+      ],
+      "term_weights": [
+        {
+          "term": "request",
+          "weight": 2.5534
+        },
+        {
+          "term": "request request",
+          "weight": 1.1313
+        },
+        {
+          "term": "resource",
+          "weight": 0.8557
+        },
+        {
+          "term": "approval",
+          "weight": 0.7597
+        },
+        {
+          "term": "access request",
+          "weight": 0.6008
+        },
+        {
+          "term": "access",
+          "weight": 0.562
+        },
+        {
+          "term": "request create",
+          "weight": 0.4691
+        },
+        {
+          "term": "resource name",
+          "weight": 0.4691
+        },
+        {
+          "term": "resource type",
+          "weight": 0.4691
+        },
+        {
+          "term": "create date",
+          "weight": 0.4691
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "label": "Topic 5",
+      "top_terms": [
+        "game",
+        "image",
+        "tonight",
+        "game tonight",
+        "image image",
+        "updated",
+        "week",
+        "fantasy",
+        "play",
+        "free"
+      ],
+      "term_weights": [
+        {
+          "term": "game",
+          "weight": 2.5469
+        },
+        {
+          "term": "image",
+          "weight": 1.3941
+        },
+        {
+          "term": "tonight",
+          "weight": 1.0009
+        },
+        {
+          "term": "game tonight",
+          "weight": 0.8745
+        },
+        {
+          "term": "image image",
+          "weight": 0.8725
+        },
+        {
+          "term": "updated",
+          "weight": 0.7912
+        },
+        {
+          "term": "week",
+          "weight": 0.758
+        },
+        {
+          "term": "fantasy",
+          "weight": 0.5179
+        },
+        {
+          "term": "play",
+          "weight": 0.4903
+        },
+        {
+          "term": "free",
+          "weight": 0.4746
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "label": "Topic 6",
+      "top_terms": [
+        "know",
+        "let",
+        "let know",
+        "would",
+        "get",
+        "need",
+        "like",
+        "want",
+        "lynn",
+        "don"
+      ],
+      "term_weights": [
+        {
+          "term": "know",
+          "weight": 2.2973
+        },
+        {
+          "term": "let",
+          "weight": 2.0772
+        },
+        {
+          "term": "let know",
+          "weight": 1.9523
+        },
+        {
+          "term": "would",
+          "weight": 0.5876
+        },
+        {
+          "term": "get",
+          "weight": 0.4303
+        },
+        {
+          "term": "need",
+          "weight": 0.4273
+        },
+        {
+          "term": "like",
+          "weight": 0.4246
+        },
+        {
+          "term": "want",
+          "weight": 0.3778
+        },
+        {
+          "term": "lynn",
+          "weight": 0.3522
+        },
+        {
+          "term": "don",
+          "weight": 0.3014
+        }
+      ]
+    },
+    {
+      "topic_id": 7,
+      "label": "Topic 7",
+      "top_terms": [
+        "meeting",
+        "staff meeting",
+        "attend",
+        "rick",
+        "staff",
+        "lynn",
+        "discuss",
+        "tuesday",
+        "scheduled",
+        "thursday"
+      ],
+      "term_weights": [
+        {
+          "term": "meeting",
+          "weight": 3.3571
+        },
+        {
+          "term": "staff meeting",
+          "weight": 0.3439
+        },
+        {
+          "term": "attend",
+          "weight": 0.3198
+        },
+        {
+          "term": "rick",
+          "weight": 0.3118
+        },
+        {
+          "term": "staff",
+          "weight": 0.3093
+        },
+        {
+          "term": "lynn",
+          "weight": 0.2714
+        },
+        {
+          "term": "discuss",
+          "weight": 0.2598
+        },
+        {
+          "term": "tuesday",
+          "weight": 0.2438
+        },
+        {
+          "term": "scheduled",
+          "weight": 0.2333
+        },
+        {
+          "term": "thursday",
+          "weight": 0.2169
+        }
+      ]
+    }
+  ],
+  "distribution": [
+    {
+      "topic_id": 0,
+      "count": 1570
+    },
+    {
+      "topic_id": 1,
+      "count": 12452
+    },
+    {
+      "topic_id": 2,
+      "count": 2617
+    },
+    {
+      "topic_id": 3,
+      "count": 1486
+    },
+    {
+      "topic_id": 4,
+      "count": 630
+    },
+    {
+      "topic_id": 5,
+      "count": 1545
+    },
+    {
+      "topic_id": 6,
+      "count": 2640
+    },
+    {
+      "topic_id": 7,
+      "count": 1700
+    }
+  ]
+}
